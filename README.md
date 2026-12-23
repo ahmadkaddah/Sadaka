@@ -1,12 +1,18 @@
+<div align="center">
+
 # 🤲 Sadaka — لعله ينشرح صدرك
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-Open-2ea44f?style=for-the-badge)](https://ahmadkaddah.github.io/Sadaka/)
+
+</div>
+
+---
 
 A small page that shares a new Quranic verse and collects visitors' duas (prayers).
 
 صفحة صغيرة بتنشر آية جديدة وبتجمع دعوات الزوار.
-
-## Live demo | التجربة المباشرة
-
-👉 https://ahmadkaddah.github.io/Sadaka/
 
 ## Features | المميزات
 
@@ -18,12 +24,12 @@ A small page that shares a new Quranic verse and collects visitors' duas (prayer
 
 ## Built with | التقنيات المستخدمة
 
-- HTML
-- CSS
-- JavaScript
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## Run locally | التشغيل محلياً
+---
 
-Open `index.html` in your browser.
+<div align="center">
 
-افتح ملف `index.html` في المتصفح.
+Made by [Ahmad Kaddah](https://github.com/ahmadkaddah) ✨
+
+</div>
